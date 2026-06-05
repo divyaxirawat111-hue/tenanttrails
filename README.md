@@ -1,16 +1,53 @@
-# React + Vite
+# TenantTrails
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React web application for browsing and reviewing rental apartments in Halifax, NS.
 
-Currently, two official plugins are available:
+Built for CSCI 4177/5709 - Lab 3 | Dalhousie University | Summer 2026
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 https://resplendent-khapse-a0cfbd.netlify.app
 
-## Expanding the ESLint configuration
+## GitHub Repository
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🐙 https://github.com/divyaxirawat111-hue/tenanttrails
+
+---
+
+## Features
+
+- Sign in / Sign up with form validation
+- Dashboard with apartment listings, search, filter, and sort
+- Apartment detail page with AI-generated summary and reviews
+- Submit a review via modal dialog
+- User profile page with edit and delete review functionality
+- Protected routes with authentication context
+- 10 passing unit and component tests
+
+## Tech Stack
+
+- React + Vite
+- React Router DOM
+- Vitest + Testing Library
+- Plain CSS
+- Deployed on Netlify
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+## Run Tests
+
+```bash
+npm run test
+```
+
+## Demo Login
+
+- Email: `alex@dal.ca`
+- Password: `password123`
